@@ -1,0 +1,16 @@
+life-rpg/
+   ├── index.html
+   ├── README.md
+   ├── QUICKSTART.md
+   ├── life-rpg-design.md
+   ├── styles/
+   │   ├── main.css
+   │   ├── animations.css
+   │   └── character.css
+   └── js/
+       ├── app.js
+       ├── storage.js
+       ├── quests.js
+       ├── ai.js
+       ├── character.js
+       └── particles.js
